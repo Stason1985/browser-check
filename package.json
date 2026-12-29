@@ -1,0 +1,43 @@
+{
+  "name": "@szhmi/browser-check-spru",
+  "version": "0.1.0",
+  "description": "Verifies a user flow against local HTML snapshots: text, selector, missing element, form fields.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "browser",
+    "flow",
+    "test",
+    "snapshot",
+    "smoke",
+    "проверка",
+    "сценарий",
+    "mcp",
+    "agent-skills",
+    "offline",
+    "russian"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/browser-check/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/browser-check.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "browser-check-spru": "skills/browser-check/scripts/browser_check.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/browser-check"
+}
